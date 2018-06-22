@@ -1,3 +1,9 @@
+## Usage
+
+This text serves as the e-mail response template for both acceptance and rejection from the DIY Healer's Flea.
+
+## Template
+
     TO: "{{Preferred name}}" <{{Email Address}}>
     SUBJECT: DIY Healer's Flea: {{Accepted|TRUE|Your application has been accepted|Information about your DIY-HF application}}
 

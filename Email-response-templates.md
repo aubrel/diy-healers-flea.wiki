@@ -1,6 +1,6 @@
 ## Usage
 
-This text serves as the e-mail response templates for the DIY Healer's Flea.
+These texts serves as e-mail response templates for the DIY Healer's Flea.
 
 ## Template
 

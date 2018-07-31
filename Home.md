@@ -8,10 +8,10 @@ Live Off the Land! :rainbow:
 
 # Definitions
 
-* Participants: Speakers and vendors who speak and vend at the Flea
-* Attendees: Members of the public who attend the Flea
-* Speakers: Participants who give talks or lead workshops at the Flea
-* Vendors: Participants who vend their wares at the Flea
+* **Participants:** Speakers and vendors who speak and vend at the Flea
+* **Attendees:** Members of the public who attend the Flea
+* **Speakers:** Participants who give talks or lead workshops at the Flea
+* **Vendors:** Participants who vend their wares at the Flea
 
 # Structural Overview
 

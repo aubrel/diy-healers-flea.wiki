@@ -18,12 +18,14 @@ Thank you so much for applying to be a Speaker at the DIY Healer's Flea on {{Eve
 
 Please take a moment to review the information below.
 
-** YOUR SPEAKER RESERVATION TICKET CAN BE FOUND AT {{Passcode QR URL}}. **
+YOUR SPEAKER RESERVATION TICKET CAN BE FOUND AT:
+
+{{Passcode QR URL}}
 
 1. Please either print this out or save this image to your phone.
 2. Upon arrival, locate an organizer and check in with them using this QR code.
 
-Your presentation will begin at {{Presentation start}} in Space {{Space code}}. A DIY Healer's Flea event coordinator will escort you to your presentation space when you arrive.
+Your presentation will begin at {{Presentation start}} in Space {{Space description}}. A DIY Healer's Flea event coordinator will escort you to your presentation space when you arrive.
 
 You will have {{Presentation duration (minutes)}} minutes for your presentation. Please bear in mind that this includes set-up, tear-down, and cleaning; running late eats into other speakers' time and throws us all out of balance.
 
@@ -64,7 +66,9 @@ Thank you so much for applying to be a Vendor at the DIY Healer's Flea on {{Even
 
 Please take a moment to review the information below.
 
-** YOUR VENDING RESERVATION TICKET CAN BE FOUND AT {{Passcode QR URL}}. **
+YOUR VENDING RESERVATION TICKET CAN BE FOUND AT:
+
+{{Passcode QR URL}}
 
 1. Please either print this out or save this image to your phone.
 2. Upon arrival, locate an organizer and check in with them using this QR code.

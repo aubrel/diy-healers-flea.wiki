@@ -139,11 +139,11 @@ Very best,
 Em & The DIY-HF team
 ```
 
-### All: Final Follow-Ups
+### All: Final Preparations
 
 ```
 TO: "{{Preferred name}}" <{{Email Address}}>
-SUBJECT: DIY Healer's Flea: {{Accepted|TRUE|Your application has been accepted|Information about your DIY-HF application}}
+SUBJECT: DIY Healer's Flea: Final Preparations
 
 Dear {{Preferred name}},
 
@@ -153,17 +153,13 @@ As one last reminder for you, please make sure you've familiarized yourself with
 
 https://healersflea.floraposidonia.xyz/register.html
 
-The Flea officially opens at {{Event time}}. In order to be prepared for your presentation, please arrive at {{Arrival time}}.
-
-PLEASE NOTE: As described in the registration form, your allotted time of {{Presentation duration (minutes)}} minutes INCLUDES your set-up and tear-down time. Please make sure you've taken this into consideration so that the next speaker can start on time!
+The Flea officially opens at {{Event time}}. In order to have ample time to set up, please arrive at {{Arrival time}}.
 
 And, once more, here's a look at some nifty tools we prepped ahead of time:
 
 Firstly, we strongly encourage you to promote the event through your preferred channels, and so we have prepared a press kit in advance for you to do just that! The kit includes Instagram and Facebook images and descriptions of the event for social media. That can can all be found here:
 
 https://healersflea.floraposidonia.xyz/press-kit
-
-No business cards? No problem! Busy friends? Automatically remind them! (Do I sound enough like an infomercial? All right!)
 
 But seriously, we prepared digital business cards for each vendor using the information you provided in your application, which you can use to promote your products at the Flea. We also prepared digital calendar tools for your friends and others to subscribe to details regarding the event. All those tools can be found here:
 

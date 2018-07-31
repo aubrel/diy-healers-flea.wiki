@@ -117,7 +117,7 @@ Em & The DIY Healer's Flea Team}}
 
 https://healersflea.floraposidonia.xyz/register.html
 
-** Please arrive for set-up at {{Arrival time}}. **
+Please arrive for set-up at {{Arrival time}}.
 
 Below, take a look at some nifty tools we prepped ahead of time.
 
@@ -153,7 +153,7 @@ As one last reminder for you, please make sure you've familiarized yourself with
 
 https://healersflea.floraposidonia.xyz/register.html
 
-** The Flea officially opens at {{Event time}}. In order to be prepared for your presentation, please arrive at {{Arrival time}}.**
+The Flea officially opens at {{Event time}}. In order to be prepared for your presentation, please arrive at {{Arrival time}}.
 
 PLEASE NOTE: As described in the registration form, your allotted time of {{Presentation duration (minutes)}} minutes INCLUDES your set-up and tear-down time. Please make sure you've taken this into consideration so that the next speaker can start on time!
 

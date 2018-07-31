@@ -95,6 +95,9 @@ Very sincerely,
 ### Vendors: Follow-Up
 
 ```
+TO: "{{Preferred name}}" <{{Email Address}}>
+SUBJECT: DIY Healer's Flea: {{Accepted|TRUE|Your application has been accepted|Information about your DIY-HF application}}
+
 Dear {{Preferred name}},
 
 {{Paid|TRUE|We're stoked|We would still love}} to have you with us for this upcoming Healer's Flea!
@@ -133,7 +136,11 @@ Em & The DIY-HF team
 ```
 
 ### All: Final Follow-Ups
+
 ```
+TO: "{{Preferred name}}" <{{Email Address}}>
+SUBJECT: DIY Healer's Flea: {{Accepted|TRUE|Your application has been accepted|Information about your DIY-HF application}}
+
 Dear {{Preferred name}},
 
 We are stoked to have you with us for this upcoming Healer's Flea!

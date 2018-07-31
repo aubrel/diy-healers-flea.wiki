@@ -96,7 +96,7 @@ Very sincerely,
 - Em & The DIY Healer's Flea Team
 ```
 
-### Vendors: Follow-Up
+### Vendors: Payment Confirmation
 
 ```
 TO: "{{Preferred name}}" <{{Email Address}}>
@@ -115,7 +115,7 @@ Em & The DIY Healer's Flea Team}}
 
 {{Paid|TRUE|To ensure you're ready for the Flea, please take one last review at the participation and registration details here:
 
-https://healersflea.floraposidonia.xyz/register.html
+https://healersflea.floraposidonia.xyz/register.html#vendor-registration
 
 Please arrive for set-up at {{Arrival time}}.
 
